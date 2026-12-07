@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **このリポジトリはアーカイブ（読み取り専用）されています。**
+>
+> `pgextwin` の公式カタログサイトは `pgextwin/catalog` へ移行済みです。本リポジトリの GitHub Pages（`https://pgextwin.github.io/website/`）は、旧 URL からの静的リダイレクト専用として読み取り専用で維持されています。
+>
+> - **現行カタログサイト（日本語）**: https://pgextwin.github.io/catalog/ja/
+> - **現行カタログサイト（English）**: https://pgextwin.github.io/catalog/en/
+> - **中央ビルド・配布リポジトリ**: https://github.com/pgextwin/build
+> - **カタログ・CLI リポジトリ**: https://github.com/pgextwin/catalog
+> - **不具合報告・お問い合わせ窓口**: https://github.com/pgextwin/build/issues
+
 # pgextwin extension catalog website
 
 [日本語](README_ja.md) | English
@@ -23,4 +34,4 @@ The site also lists possible alternatives and future candidates. These are **not
 
 [English website](https://pgextwin.github.io/catalog/en/) · [日本語サイト](https://pgextwin.github.io/catalog/ja/)
 
-pgextwin is an independent community project. For extension behavior, consult the upstream documentation. [Report problems](https://github.com/pgextwin/website/issues).
+pgextwin is an independent community project. For extension behavior, consult the upstream documentation. [Report problems](https://github.com/pgextwin/build/issues).
